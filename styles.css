@@ -1386,8 +1386,8 @@ svg {
   border-right: 1px solid var(--line);
 }
 
-.skill-group:nth-child(5),
 .skill-group:nth-child(6),
+.skill-group:nth-child(7),
 .skill-group:last-child {
   border-bottom: 0;
 }

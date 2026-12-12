@@ -114,8 +114,11 @@
         .project p {
             margin: 0;
         }
-        .item {
+        .item li, .item-header {
             break-inside: avoid;
+        }
+        .item-header, .item-role {
+            break-after: avoid;
         }
         .section-title {
             break-after: avoid;
@@ -125,7 +128,7 @@
 <body>
     <div class="header">
         <h1>FARDIN SALEHIZADEH</h1>
-        <div class="title">Senior Frontend Engineer &middot; React &middot; Next.js &middot; TypeScript &middot; AI-Native Development</div>
+        <div class="title">Full-Stack Developer &middot; React &middot; Next.js &middot; Node.js &middot; NestJS &middot; TypeScript</div>
         <div class="meta">Isfahan, Iran &middot; Open to remote, on-site &amp; hybrid</div>
         <div class="links">
             Portfolio: <a href="https://fardinslh.github.io/fardinsalehi">fardinslh.github.io/fardinsalehi</a> &middot; GitHub: <a href="https://github.com/fardinslh">github.com/fardinslh</a> &middot; LinkedIn: <a href="https://linkedin.com/in/fardinsalehi">linkedin.com/in/fardinsalehi</a>
@@ -134,16 +137,23 @@
 
     <div class="section-title">Profile</div>
     <p>
-        Senior Frontend Engineer with 4+ years of production experience building complex web applications with React, Next.js, and TypeScript. Experienced in enterprise CRM systems, real-time interfaces, onchain and decentralized trading products, data-heavy operational tools, dashboards, role-based workflows, and performance-focused UI engineering. Strong focus on AI-native software development, using coding agents, LLMs, local models, and automation as part of the engineering workflow.
+        Full-stack developer with 6+ years of production frontend experience in React, Next.js, and TypeScript, working with Node.js on the backend. I build REST APIs with NestJS, Prisma, and PostgreSQL, along with Node.js bots and third-party integrations. My frontend work covers enterprise CRM systems, real-time interfaces, onchain trading products, and data-heavy operational tools. I use coding agents, LLMs, and automation as part of my daily engineering workflow.
     </p>
 
     <div class="section-title">Core Skills</div>
     <div class="skill-row"><strong>Frontend:</strong> React &middot; Next.js &middot; TypeScript &middot; JavaScript &middot; Tailwind CSS &middot; HTML5 &middot; CSS3 &middot; App Router &middot; SSR &middot; SSG &middot; PWA</div>
+    <div class="skill-row"><strong>Backend:</strong> Node.js &middot; NestJS &middot; TypeScript &middot; REST API design &middot; Next.js Route Handlers &middot; PostgreSQL &middot; Prisma &middot; Supabase &middot; Transactions &amp; idempotency &middot; Request validation &middot; Telegram bots (grammY) &middot; MCP servers &middot; Docker</div>
     <div class="skill-row"><strong>State &amp; Data:</strong> TanStack React Query &middot; Redux Toolkit &middot; Zustand &middot; Context API &middot; React Hook Form &middot; REST APIs &middot; Socket.IO</div>
     <div class="skill-row"><strong>UI &amp; Performance:</strong> ECharts &middot; Framer Motion &middot; three.js &middot; Material UI &middot; SCSS &middot; Bootstrap &middot; Code Splitting &middot; Responsive &amp; RTL UI</div>
     <div class="skill-row"><strong>AI &amp; Developer Tooling:</strong> OpenAI Codex &middot; Codex CLI &middot; Claude Code &middot; AI-assisted development &middot; Agentic coding workflows &middot; Local LLMs &middot; Ollama &middot; Qwen &middot; Gemini &middot; Prompt Engineering</div>
-    <div class="skill-row"><strong>Engineering:</strong> Git &middot; GitHub &middot; Agile &middot; Playwright &middot; Browser Automation &middot; Docker &middot; Vercel &middot; Figma &middot; FastAPI (working knowledge) &middot; Kotlin/Jetpack Compose (working knowledge)</div>
+    <div class="skill-row"><strong>Engineering:</strong> Git &middot; GitHub &middot; Agile &middot; Vitest &middot; Playwright &middot; Browser Automation &middot; GitHub Actions &middot; Vercel &middot; Figma &middot; FastAPI (working knowledge) &middot; Kotlin/Jetpack Compose (working knowledge)</div>
     <div class="skill-row"><strong>Web3:</strong> Robinhood Chain &middot; viem &middot; EVM wallets &middot; Stellar &middot; Stellar APIs &middot; DEX interfaces &middot; Crypto UX</div>
+
+    <div class="section-title">Full-Stack &amp; Node.js Projects</div>
+    <div class="project"><span class="project-name"><a href="https://github.com/fardinslh/gameBot" style="color:inherit">Crown &amp; Coin</a></span> <span class="project-tech">&mdash; NestJS &middot; Prisma &middot; PostgreSQL &middot; Next.js &middot; PixiJS &middot; Docker</span><p>Full-stack strategy game in a TypeScript monorepo. Built the NestJS REST API for a server-authoritative economy, raids, guilds, seasons, and a shop, with idempotent requests, PostgreSQL advisory locks against concurrent updates, a deterministic battle engine, 21 Prisma migrations, and unit and integration tests.</p></div>
+    <div class="project"><span class="project-name"><a href="https://github.com/fardinslh/priceCollector" style="color:inherit">Price Collector</a></span> <span class="project-tech">&mdash; Node.js &middot; TypeScript &middot; grammY &middot; MCP SDK &middot; Zod &middot; Docker</span><p>Telegram shopping assistant that compares prices across Digikala, Torob, and Zoomit, with Gemini-powered Persian search, background price-drop alerts, caching, rate limiting, and an MCP server that exposes price comparison to AI agents.</p></div>
+    <div class="project"><span class="project-name"><a href="https://solana-pulse-dashboard.vercel.app" style="color:inherit">SolanaPulse</a></span> <span class="project-tech">&mdash; Next.js Route Handlers &middot; TypeScript &middot; GitHub Actions</span><p>Live network-report API and dashboard that collects data from Solana RPC, CoinGecko, and DeFiLlama on the server, with fallbacks, caching, anomaly detection, and JSON and Markdown output.</p></div>
+    <div class="project"><span class="project-name">Takhsis</span> <span class="project-tech">&mdash; Next.js 16 &middot; FastAPI &middot; Docker &middot; Caddy &middot; RTL UI</span><p>Persian stock and shipment allocation system in daily production use: imports branch stock and sales workbooks, applies supply-period rules, previews load completion before and after, and exports SAP, Excel, and PDF files.</p></div>
 
     <div class="section-title">Professional Experience</div>
 
@@ -155,7 +165,7 @@
         <div class="item-role">Senior Front-End Developer</div>
         <ul>
             <li><strong>Taskino CRM:</strong> own the frontend of an enterprise CRM for specialists, supervisors, and managers, with analytics, planning, approvals, notifications, role-based dashboards, and live Socket.IO workflows.</li>
-            <li><strong>Takhsis:</strong> built a Persian stock and shipment allocation system in daily production use that turns branch stock and sales workbooks into shipment plans, with load-completion previews and SAP, Excel, and PDF exports.</li>
+            <li><strong>Takhsis:</strong> built, full-stack, a Persian stock and shipment allocation system in daily production use that turns branch stock and sales workbooks into shipment plans, with load-completion previews and SAP, Excel, and PDF exports.</li>
             <li><strong>Customer Insight:</strong> built a client-side analytics portal that segments customers into LRFMC clusters with searchable results and CSV export.</li>
             <li>Use AI-assisted engineering workflows for implementation, debugging, refactoring, and repetitive development tasks.</li>
         </ul>
@@ -164,7 +174,7 @@
     <div class="item">
         <div class="item-header">
             <span class="item-title">Lumen</span>
-            <span class="item-date">2022 &mdash; Present</span>
+            <span class="item-date">2020 &mdash; Present</span>
         </div>
         <div class="item-role">Front-End Developer &rarr; Senior Front-End Developer</div>
         <ul>
@@ -172,7 +182,7 @@
             <li><strong>Polyshot.io</strong> (2025&ndash;2026): improved rendering performance and real-time reliability across data-driven sports-market views and built design-system-oriented components.</li>
             <li><strong>lu.meme</strong> (2024&ndash;2025): built Stellar-powered discovery, minting, trading, market charts, swaps, liquidity, profiles, and PWA flows in a production Next.js app.</li>
             <li><strong>Salmooni.com</strong> (2024): strengthened the mobile booking experience through responsive refinement, render optimization, and reliable form validation.</li>
-            <li><strong>Lumenswap.io</strong> (2022&ndash;2023): built reusable responsive components and refined motion and interaction patterns for a production cryptocurrency application.</li>
+            <li><strong>Lumenswap.io</strong> (2020&ndash;2023): built reusable responsive components and refined motion and interaction patterns for a production cryptocurrency application.</li>
         </ul>
     </div>
 
@@ -188,8 +198,7 @@
         </ul>
     </div>
 
-    <div class="section-title">Selected Projects</div>
-    <div class="project"><span class="project-name">Takhsis</span> <span class="project-tech">&mdash; Next.js 16 &middot; FastAPI &middot; Docker &middot; Caddy &middot; RTL UI</span><p>Persian stock and shipment allocation system in daily production use: imports branch stock and sales workbooks, applies supply-period rules, previews load completion before and after, and exports SAP, Excel, and PDF files.</p></div>
+    <div class="section-title">More Projects</div>
     <div class="project"><span class="project-name">Dezhgir</span> <span class="project-tech">&mdash; TypeScript &middot; three.js &middot; Nakama &middot; Capacitor</span><p>Tower-conquest strategy game for Bale, Eitaa, Telegram mini apps and Android, with a deterministic simulation, procedural three.js models, 200 campaign levels, online 1v1 battles, and Zarinpal payments.</p></div>
     <div class="project"><span class="project-name">Golestan Customer Insight</span> <span class="project-tech">&mdash; React &middot; TypeScript &middot; Vite &middot; TanStack Table</span><p>Client-side Persian analytics portal that maps sales workbook columns and segments customers into six LRFMC clusters with searchable results and CSV export.</p></div>
     <div class="project"><span class="project-name">Taskino</span> <span class="project-tech">&mdash; Next.js &middot; React Query &middot; Socket.IO &middot; Role-based UI</span><p>Enterprise CRM with reporting, approvals, recurring schedules, performance analytics, and three role-based dashboards.</p></div>
@@ -198,7 +207,7 @@
     <div class="project"><span class="project-name">Ehraz</span> <span class="project-tech">&mdash; React &middot; TypeScript &middot; Role-based UI</span><p>Persian identity-verification workflow for onboarding gold sellers and reviewing verification cases.</p></div>
 
     <div class="section-title">AI &amp; Engineering Focus</div>
-    <p>AI-Native Development &middot; Agentic Coding &middot; LLM Developer Tooling &middot; AI-Assisted Debugging &middot; Local LLM Workflows &middot; Developer Automation &middot; Frontend Architecture</p>
+    <p>AI-Native Development &middot; Agentic Coding &middot; LLM Developer Tooling &middot; AI-Assisted Debugging &middot; Local LLM Workflows &middot; Developer Automation &middot; Full-Stack TypeScript Architecture</p>
 
     <div class="section-title">Education</div>
     <p>
